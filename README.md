@@ -22,4 +22,5 @@ It includes:
 Option 1 – Run in Google Colab (Recommended)
 Open the Notebook
 
-Download the file iris_classification.ipynb from the notebooks/ folder of this repository.
+
+Download the file iris_flower_classification.ipynb from the notebooks/ folder of this repository.
