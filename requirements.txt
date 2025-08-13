@@ -1,0 +1,14 @@
+
+---
+
+## ⚙️ Requirements
+Install dependencies from `requirements.txt`:
+```bash
+pip install -r requirements.txt
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+joblib

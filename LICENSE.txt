@@ -1,0 +1,4 @@
+
+---
+
+Do you want me to **package this full repo with README, requirements.txt, and your code** into a ready-to-upload ZIP so you can directly push it to GitHub? That way it will be instantly compliant with the rubric.
